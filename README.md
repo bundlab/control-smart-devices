@@ -191,6 +191,31 @@ http://127.0.0.1:8000
 
 ---
 
+# 🩺 API Health Check
+
+Use the health-check endpoint to verify that the backend API is running:
+
+```http
+GET /health
+```
+
+Successful response (`200 OK`):
+
+```json
+{
+  "status": "healthy",
+  "service": "control-smart-devices"
+}
+```
+
+Example:
+
+```bash
+curl http://127.0.0.1:8000/health
+```
+
+---
+
 # 🔌 Supported Device Types
 
 The API accepts only the following device types when creating (`POST /devices/`)
