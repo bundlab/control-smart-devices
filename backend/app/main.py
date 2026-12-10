@@ -16,3 +16,12 @@ app.include_router(automation.router)
 @app.get("/")
 def root():
     return {"message": "Smart Home API Running"}
+
+
+@app.get("/health", tags=["Health"], status_code=200)
+def health_check() -> dict[str, str]:
+    """Return the API's current health status."""
+    return {
+        "status": "healthy",
+        "service": "control-smart-devices",
+    }
