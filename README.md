@@ -191,6 +191,16 @@ http://127.0.0.1:8000
 
 ---
 
+# 📖 API Documentation
+
+See the [Device Management API guide](docs/device-api.md) for endpoint paths,
+request fields, response schemas, status codes, and copyable `curl` examples.
+
+When the backend is running, interactive API documentation is also available
+at `http://127.0.0.1:8000/docs`.
+
+---
+
 # 🔌 Supported Device Types
 
 The API accepts only the following device types when creating (`POST /devices/`)
